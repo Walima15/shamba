@@ -1,0 +1,26 @@
+# Build output, including the program keypair Anchor writes to target/deploy.
+target/
+.anchor/
+test-ledger/
+dist/
+.next/
+**/*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Local signing keys. Never commit these.
+# Public keys such as keys/shamba-program.pub are safe to keep.
+keys/*
+!keys/*.pub
+**/*-keypair.json
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Logs and OS files
+.DS_Store
+Thumbs.db
+*.log
